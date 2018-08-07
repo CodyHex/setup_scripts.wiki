@@ -1,3 +1,3 @@
 Welcome to the setup_scripts wiki!
 
-![Test Wiki Img](raw/pic/gui.png)
+![Test Wiki Img](/raw/pic/gui.png)
